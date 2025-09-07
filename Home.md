@@ -23,3 +23,8 @@ In the future, many people will try to build deep learning models in this field,
   After recovering and re-examining the work, I realized that their seemingly "impressive" work was nothing more than a stacking of previous research, and I regained my confidence.
 
 
+  CherryScallion 07.09.25:
+C_Scallion 14:13:51
+Designed and modified the network: Decode EEG into tensors - Multiple parallel feature branches capture short-term frequency features, long-term and delayed information features, and channel-to-channel connectivity features - Cross-modal attention function - Fusion at the U-Net bottleneck layer - Synthesize fMRI images - Construct whole-brain HRF auxiliary loss. This is the initial implementation, and I'm starting to code.I hope no one sees this project and steals my work, I really put a lot of effort into it。
+
+
