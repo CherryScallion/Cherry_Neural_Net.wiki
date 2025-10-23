@@ -70,7 +70,7 @@ CherryScallion 02.10.2025: I built all the frameworks of the script a few days a
 God, I feel I can't settle down to review the code, maybe because I'm not good at it, and it takes a lot of effort to understand them. Should I be glad that I still have enough foundation to read?
 
 
-CherryScallion 03.10.2025: Current vision costs about 4 mins and 30s in preparation stage and total 1 hours and 37 mins for a very large dataset (natural observing dataset), which is barely acceptable.
+CherryScallion 03.10.2025: Current version costs about 4 mins and 30s in preparation stage and total 1 hours and 37 mins for a very large dataset (natural observing dataset), which is barely acceptable.
 
 
 CherryScallion 13.10.2025: I achieved the following scores in this round of pre-training: 
