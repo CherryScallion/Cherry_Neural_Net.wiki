@@ -83,3 +83,6 @@ CherryScallion 13.10.2025: I achieved the following scores in this round of pre-
 
 I didn't perform any time correction on the data, but this performance is already better than expected, and I think my network has great potential.
 Also, I euthanized my cat yesterday, I couldn't bear to see her continue to suffer from her genetic disease.
+
+
+CherryScallion 23.10.2025: I’ve been working on training and validate the module these days, considering a whole NODDI dataset training costs about 16 hours to finish, my process is too slow. I spend at least 5 days just because the training crashed dure to the memory insufficient or the model didn’t be saved somehow. When I finished this, new problem comes, though I got a 0.6772 in SSIM, a 0.1067 in MSE (Which is very nice), the final image the network outputs appears some unexpected stripe repeating fragments. At first I thought it was run.py who brings the error, but after a few days of troubleshooting, I found it was slice.py, then I have to recheck the slice mechanism and the codes, luckily I think I have solved the problem now, and today I downloaded full Oddball dataset too, so maybe I still do made some progress. I’ll upload new vision of the model on Github once I validated this vision.
