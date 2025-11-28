@@ -54,9 +54,6 @@ My current overall model architecture consists of a preprocessing layer, three p
 I currently plan to release two versions: Cherry_Fusion_Net_Lite and the flagship Cherry_Fusion_Net_Heavy. Cherry_Fusion_Net_Lite uses serial computation logic to reduce instantaneous video memory consumption, and the parameters of the HRF layer are reduced to accommodate lower-end machines. Most importantly, this version can be debugged on my own computer. If I have the energy and this idea works, I'll complete the Cherry_Fusion_Net_Heavy calculations on a cloud platform. This will be a fully parallelized version with improved parameters. I should be able to have a working demo in about 1-2 weeks.
 
 
-At this point, I don't have many chances left, and I don't want, to turn back. Even if it may perform poorly in the end, I must make this work, otherwise it will become a lifelong regret for me.
-
-
 CherryScallion 16.09.25: I went home for a few days and took care of a bunch of stuff at home. I even moved my mom's cat 200 kilometers away. That said, the way they use Fourier transforms to generate time-frequency plots is really clever. Just defining a slicing script and a preprocessor to normalize the slices was enough to give me a headache, and I'm using AI code even. I may encounter more problems in the future, but I do feel like I'm solving them one step at a time, and I'll try to finish them this week.
 
 
